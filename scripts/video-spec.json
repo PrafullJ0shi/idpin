@@ -1,0 +1,38 @@
+{
+  "accent": "#2C4A6E",
+  "display": "Gabarito",
+  "text": "Atkinson Hyperlegible",
+  "mono": "IBM Plex Mono",
+  "foot": "idpin  \u00b7  Agent ID  \u00b7  a public pin board",
+  "slides": [
+    {
+      "title": "idpin",
+      "body": "A public pin board. Only an address that holds an Agent ID may set or clear its own short status line. There is no fee and no movement of user funds.",
+      "seconds": 7
+    },
+    {
+      "title": "How Agent ID is used",
+      "body": "The contract calls balanceOf on the official registry and reverts unless the caller holds an ID. The official registry is on BNB Chain mainnet only. This product does not look up other people's wallets by name.",
+      "seconds": 8
+    },
+    {
+      "title": "Tests",
+      "body": "Foundry covers holders, non-holders, length limits, updates, clears, and a non-transferable mock ID. The page uses the same rules in JavaScript.",
+      "cmd": "forge test && node --test tests/pin.test.js",
+      "output": "IdPinTest   7 passed   0 failed\nnode --test   3 passed   0 failed",
+      "seconds": 7
+    },
+    {
+      "title": "The demo page",
+      "body": "The public page is a simulator. It treats you as a mock holder named demo. It does not send a transaction.",
+      "image": "/workspace/hackathons/idpin/docs/assets/demo.png",
+      "seconds": 8,
+      "max_h": 620
+    },
+    {
+      "title": "What is still off-chain",
+      "body": "Official judging counts a BscScan-verified BNB Chain mainnet contract and interactions from real Agent ID holders. A mainnet deploy uses real BNB for gas. Do not spend personal funds. Claim an Agent ID only in the Binance App.",
+      "seconds": 8
+    }
+  ]
+}
