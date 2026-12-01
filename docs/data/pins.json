@@ -1,0 +1,13 @@
+{
+  "notice": "Fixture pins for the public simulator. They are not on-chain Agent ID posts.",
+  "you": { "poster": "0xA11CE00000000000000000000000000000000A11", "handle": "demo", "holder": true },
+  "pins": [
+    {
+      "poster": "0xB0B0000000000000000000000000000000000B0B",
+      "handle": "sample",
+      "text": "Accepting briefing jobs until Friday, testnet only.",
+      "updatedAt": 1796112000,
+      "set": true
+    }
+  ]
+}

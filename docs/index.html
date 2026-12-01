@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>idpin — a public pin for Agent ID holders</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Gabarito:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>idpin</h1>
+    <p class="muted">A public pin board. Only an address that holds an Agent ID may set or clear its own line. This page is a simulator of the same rule the contract uses. It is not the on-chain path, and it does not look up other people's wallets by name.</p>
+
+    <label>Your pin (this simulator treats you as the mock holder "demo")
+      <textarea id="text" maxlength="256" placeholder="A short public status, up to 256 bytes"></textarea>
+    </label>
+    <div class="row">
+      <button id="set" type="button">Set pin</button>
+      <button id="clear" class="quiet" type="button">Clear pin</button>
+      <button id="reset" class="quiet" type="button">Reset sample</button>
+    </div>
+    <p id="error"></p>
+
+    <h2>The board</h2>
+    <div id="board"></div>
+
+    <h2>On-chain use</h2>
+    <p>The Solidity contract calls <code>balanceOf</code> on the Agent ID registry and reverts unless the caller holds an ID. Official Agent IDs exist only on BNB Chain mainnet and are claimed in the Binance App. This repository ships a testnet mock and a mainnet deploy script. A mainnet broadcast would use real BNB for gas. Do not spend personal funds.</p>
+
+    <footer>
+      <a href="https://github.com/PrafullJ0shi/idpin">Source</a>
+      · <a href="METHOD.md">Method</a>
+      · <a href="RESULTS.md">Results</a>
+      · MIT licence
+    </footer>
+  </main>
+  <script src="pin.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
